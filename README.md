@@ -44,23 +44,31 @@ Before running this project, make sure you have:
 
 Step 1: Clone the Repository
 git clone https://github.com/Nikhithaa-S/price-drop-notifier.git
+
 Step 2: Open the Project Folder
 cd price-drop-notifier
+
 Step 3: Create a Virtual Environment
 python -m venv venv
+
 Step 4: Activate the Virtual Environment
 For Windows PowerShell:
 venv\Scripts\Activate
+
 Step 5: Install Required Packages
 pip install flask requests beautifulsoup4 mysql-connector-python plyer APScheduler
+
 Step 6: Configure MySQL
+
 1.	Open MySQL Workbench.
 2.	Create a database named price_notifier.
 3.	Create the required products table.
 4.	Add the MySQL connection details in db.py.
 5.	Make sure the table includes the alert_sent column.
+   
 Step 7: Run the Application
 python app.py
+
 Step 8: Open the Website
 Open your browser and visit:
 http://127.0.0.1:5000
@@ -70,7 +78,9 @@ Note: Keep the Flask application and computer running for automatic price checki
 **6. Developed By**
 
 Name: Nikhithaa S
+
 Department: Computer Science and Engineering
+
 Project: Price Drop Notifier
+
 Programming Language: Python
-________________________________________
