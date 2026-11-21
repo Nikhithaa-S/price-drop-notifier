@@ -75,7 +75,11 @@ http://127.0.0.1:5000
 Enter an Amazon product URL and target price to start tracking.
 Note: Keep the Flask application and computer running for automatic price checking every 30 minutes. Product extraction depends on Amazon webpage availability and structure.
 
-**6. Developed By**
+**6. References**
+ 1. Refer code folder for source code
+ 2. Refer resources folder for PPT
+ 
+**7. Developed By**
 
 Name: Nikhithaa S
 
