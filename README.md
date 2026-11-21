@@ -1,11 +1,13 @@
 # price-drop-notifier
 **1. Overview**
+
  Price Drop Notifier is a Python-based web application that helps users track Amazon product prices automatically.
 Users can enter a product URL and set their desired target price. The application extracts the current product price, stores product details in a MySQL database, and compares the current price with the target price.
 When the current price reaches or falls below the target price, the application sends a Windows desktop notification.
 The system also checks saved product prices automatically every 30 minutes using APScheduler.
 
 **2. Objectives**
+
 •	To automate Amazon product price monitoring.
 •	To allow users to set their desired target price.
 •	To extract product names and current prices.
@@ -13,7 +15,9 @@ The system also checks saved product prices automatically every 30 minutes using
 •	To compare current prices with target prices.
 •	To send desktop notifications when the target price is reached.
 •	To reduce manual price checking.
+
 **3. Technologies Used**
+
 Technology	Purpose
 Python	Main programming language
 Flask	Web application framework
@@ -24,7 +28,9 @@ Requests	Fetching webpage content
 BeautifulSoup	Web scraping
 Plyer	Desktop notifications
 APScheduler	Automatic price checking
+
 **4. Prerequisites**
+
 Before running this project, make sure you have:
 •	Python 3 installed.
 •	MySQL Server installed.
@@ -33,7 +39,9 @@ Before running this project, make sure you have:
 •	Google Chrome or another web browser.
 •	Internet connection.
 •	Required Python packages.
+
 **5. How to Run the Project**
+
 Step 1: Clone the Repository
 git clone https://github.com/Nikhithaa-S/price-drop-notifier.git
 Step 2: Open the Project Folder
@@ -58,7 +66,9 @@ Open your browser and visit:
 http://127.0.0.1:5000
 Enter an Amazon product URL and target price to start tracking.
 Note: Keep the Flask application and computer running for automatic price checking every 30 minutes. Product extraction depends on Amazon webpage availability and structure.
+
 **6. Developed By**
+
 Name: Nikhithaa S
 Department: Computer Science and Engineering
 Project: Price Drop Notifier
