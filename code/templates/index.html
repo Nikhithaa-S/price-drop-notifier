@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Price Drop Notifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Price Drop Notifier</h1>
+
+    <p>Track product prices and get notified when prices drop!</p>
+
+    <form action="/track" method="POST">
+
+        <input
+            type="url"
+            name="product_url"
+            placeholder="Enter Product URL"
+            required
+        >
+
+        <input
+            type="number"
+            name="target_price"
+            placeholder="Enter Target Price (₹)"
+            min="0.01"
+            step="0.01"
+            required
+        >
+
+        <button type="submit">Track Product</button>
+
+    </form>
+    </form>
+
+<br><br>
+<a href="/products">View My Tracked Products</a>
+
+</body>
+</html>
