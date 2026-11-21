@@ -4,6 +4,7 @@
 Users can enter a product URL and set their desired target price. The application extracts the current product price, stores product details in a MySQL database, and compares the current price with the target price.
 When the current price reaches or falls below the target price, the application sends a Windows desktop notification.
 The system also checks saved product prices automatically every 30 minutes using APScheduler.
+
 **2. Objectives**
 •	To automate Amazon product price monitoring.
 •	To allow users to set their desired target price.
